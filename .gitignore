@@ -1,5 +1,4 @@
 cnn310/
-__pycache__/
 *.pyd
 *.dll
 *.h5
@@ -8,3 +7,5 @@ __pycache__/
 *.pb
 *.onnx
 *.tflite
+__pycache__/
+src/weights/
