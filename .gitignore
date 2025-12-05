@@ -1,0 +1,10 @@
+cnn310/
+__pycache__/
+*.pyd
+*.dll
+*.h5
+*.weights
+*.checkpoint
+*.pb
+*.onnx
+*.tflite
